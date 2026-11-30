@@ -726,7 +726,7 @@ function startVideo(){$$('video[data-v]').forEach(v=>{v.muted=true;v.defaultMute
   ['touchend','scroll'].forEach(ev=>addEventListener(ev,tryPlay,{passive:true}))})}
 let audio=null;const mb=$('#mbtn');
 function setPlay(on){mb.classList.toggle('play',on);mb.setAttribute('aria-pressed',on);mb.setAttribute('aria-label',on?'Pause music':'Play music')}
-function startMusic(){try{if(!audio){if(!MUSIC){audio=new Audio('music.mp3')}else{const bin=atob(MUSIC),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);audio=new Audio(URL.createObjectURL(new Blob([u],{type:'audio/mpeg'})))};audio.loop=true;audio.volume=.7}
+function startMusic(){try{if(!audio){if(!MUSIC){audio=new Audio('music/music.mp3')}else{const bin=atob(MUSIC),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);audio=new Audio(URL.createObjectURL(new Blob([u],{type:'audio/mpeg'})))};audio.loop=true;audio.volume=.7}
   audio.play().then(()=>setPlay(true)).catch(()=>setPlay(false))}catch(e){setPlay(false)}}
 mb.addEventListener('click',()=>{if(audio&&!audio.paused){audio.pause();setPlay(false)}else startMusic()});
 

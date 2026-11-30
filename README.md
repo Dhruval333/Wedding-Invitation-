@@ -8,14 +8,14 @@ You can do this from the GitHub website or app without touching any code:
 
 1. Open the folder that holds the file you want to change.
 2. Tap **Add file › Upload files**.
-3. Upload your new file using **exactly the same name** as the old one (for example `priya-photo.jpg`). GitHub replaces the old file.
+3. Upload your new file into the right folder (`music`, `images` or `videos`) using **exactly the same name** as the old one (for example `priya-photo.jpg`). GitHub replaces the old file.
 4. Tap **Commit changes**. The site updates in about a minute. If it still shows the old file, reload the page.
 
 Names must match exactly, including lowercase letters and the extension (`.jpg`, `.mp4`, `.mp3`). A `.jpeg` or `.png` file must be renamed or converted to `.jpg` first.
 
 | File | Where it shows |
 |---|---|
-| `music.mp3` | Background song (starts when the guest opens the invitation, loops) |
+| `music/music.mp3` | Background song (starts when the guest opens the invitation, loops) |
 | `images/ganesh.jpg` | Ganesh medallion on the opening doors |
 | `images/opening-temple.jpg` | Opening scene, shown before its video starts |
 | `videos/opening-temple.mp4` | Opening scene video (temple and couple) |
